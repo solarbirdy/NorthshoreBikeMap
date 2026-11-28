@@ -11,18 +11,19 @@ Combining Greater Northshore, City of Seattle, 2 Line Eastside, and Newcastle to
 
 You may submit new route data via issues here on Github, or [leave them in the "contact me" post on my blog](https://solarbird.net/blog/2024/06/17/contact-bikemap/).
 
-**Latest Release 2.1.6 - October 10, 2026**
+**Latest Release 2.1.7 - November 27, 2026**
+
+* UPGRADED: Bike lands between Seward Park and Chief Sealth Trail are now separated and protected by barriers; markings upgraded to reflect that (MEGAMAP only)
+* ADDED: As almost an accident of construction, the first micro-segment of Eastrail Trail in the downtown segment around Woodinville already exists, connecting 132nd and 133rd along Woodinville-Snohomish Road. It's fully signed and everything. There are other sections also completed, but still are fenced off, pending landscaping and connections to unbuilt infrastructure.
+* CLOSURE EXTENDED: 80th Ave NE in Kenmore north of SR-522 will remain closed to through traffic for construction into late spring 2027, due to the contractor's decision to work through the winter as weather permits. The plan had been to cease work for some months and complete in late spring and summer, so this should result in the project being completed sooner overall.
+* WORK TIME EXTENDED: The NE 125th/NE 130th rework is not complete and won't be for another few months depending upon weather, but the map still showed "through November 2026." I have updated the notice to read "into early 2027" as while work does continue there is not a firm end date.
+
+Previous releases:
+
+Changes with 2.1.6 (October 10, 2026):
 
 * ADDED: Buffered bike lanes on Bel-Red Road in Redmond from W. Lake Sammamish Parkway through NE 30th St.
 * EXTENDED: The construction blockage on 80th Ave NE - the entire street is closed to through traffic between Bothell Way and 185th - has been extended from end of October through **December**. The warning flag has been edited to reflect the new timeline.
-
-Coming in next release:
-
-* UPGRADED: Bike lands between Seward Park and Chief Sealth Trail are now separated and protected by barriers; markings upgraded to reflect that (MEGAMAP only)
-* NEW: As almost an accident of construction, the first micro-segment of Eastrail Trail in the downtown segment around Woodinville already exists, connecting 132nd and 133rd along Woodinville-Snohomish Road. It's fully signed and everything. There are other sections also completed, but still are fenced off, pending landscaping and connections to unbuilt infrastructure; there are even more sections that are just large gravel right now but are open, whether officially or not, particularly to the west where you can go all the way to Sammamish River Trail. It's even signed. But it involves an unimproved railroad trestle which is insufficiently railed, so I am not including that part.
-* CLOSURE EXTENDED: 80th Ave NE in Kenmore north of SR-522 will remain closed to through traffic for construction into late spring 2027, due to the contractor's decision to work through the winter as weather permits. The plan had been to cease work for some months and complete in late spring and summer, so this should result in the project being completed sooner overall.
-
-Previous releases:
 
 Changes with 2.1.5 (August 21, 2026):
 
