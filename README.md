@@ -18,6 +18,10 @@ You may submit new route data via issues here on Github, or [leave them in the "
 * CLOSURE EXTENDED: 80th Ave NE in Kenmore north of SR-522 will remain closed to through traffic for construction into late spring 2027, due to the contractor's decision to work through the winter as weather permits. The plan had been to cease work for some months and complete in late spring and summer, so this should result in the project being completed sooner overall.
 * WORK TIME EXTENDED: The NE 125th/NE 130th rework is not complete and won't be for another few months depending upon weather, but the map still showed "through November 2026." I have updated the notice to read "into early 2027" as while work does continue there is not a firm end date.
 
+Coming in next release:
+
+* Amped Adventure have closed their Lake Forest Park storefront, and moved sales to the same location as their repair building at 6801 216th St SW, at the intersection of 216th St. SW and Interurban Trail. Their unlabelled "Bike store" icon moved to reflect the move.
+
 Previous releases:
 
 Changes with 2.1.6 (October 10, 2026):
