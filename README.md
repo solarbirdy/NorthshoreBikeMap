@@ -14,13 +14,15 @@ You may submit new route data via issues here on Github, or [leave them in the "
 **Latest Release 2.1.7 - November 27, 2026**
 
 * UPGRADED: Bike lanes between Seward Park and Chief Sealth Trail are now separated and protected by barriers; markings upgraded to reflect that (MEGAMAP only)
-* ADDED: As almost an accident of construction, the first micro-segment of Eastrail Trail in the downtown segment around Woodinville already exists, connecting 132nd and 133rd along Woodinville-Snohomish Road. It's fully signed and everything. There are other sections also completed, but still are fenced off, pending landscaping and connections to unbuilt infrastructure.
-* CLOSURE EXTENDED: 80th Ave NE in Kenmore north of SR-522 will remain closed to through traffic for construction into late spring 2027, due to the contractor's decision to work through the winter as weather permits. The plan had been to cease work for some months and complete in late spring and summer, so this should result in the project being completed sooner overall.
-* WORK TIME EXTENDED: The NE 125th/NE 130th rework is not complete and won't be for another few months depending upon weather, but the map still showed "through November 2026." I have updated the notice to read "into early 2027" as while work does continue there is not a firm end date.
+* ADDED: As almost an accident of construction, the first micro-segment of Eastrail Trail in the downtown segment around Woodinville already exists, connecting 132nd and 133rd along Woodinville-Snohomish Road. It's fully signed and everything. There are other sections also completed, but still are fenced off, pending landscaping and connections to unbuilt infrastructure. (Both maps)
+* CLOSURE EXTENDED: 80th Ave NE in Kenmore north of SR-522 will remain closed to through traffic for construction into late spring 2027, due to the contractor's decision to work through the winter as weather permits. The plan had been to cease work for some months and complete in late spring and summer, so this should result in the project being completed sooner overall. (Both maps)
+* WORK TIME EXTENDED: The NE 125th/NE 130th rework is not complete and won't be for another few months depending upon weather, but the map still showed "through November 2026." I have updated the notice to read "into early 2027" as while work does continue there is not a firm end date. (Both maps)
 
 Coming in next release:
 
 * Amped Adventure have closed their Lake Forest Park storefront, and moved sales to the same location as their repair building at 6801 216th St SW, at the intersection of 216th St. SW and Interurban Trail. Their unlabelled "Bike store" icon moved to reflect the move.
+* New second bike store in Bothell: Bicycle Centres of Everett in Bothell, on Beardslee Blvd near Cascadia College/UW BOthell. An icon will be added.
+* Also on Beardslee, a section of eastbound bike lane got upgraded to a separated path, from NE 185th to a bit short of 110th Ave NE. Basically, it's the area in front of the new dorms. Markings will be changed to reflect that section.
 
 Previous releases:
 
