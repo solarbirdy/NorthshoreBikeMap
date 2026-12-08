@@ -23,6 +23,7 @@ Coming in next release:
 * Amped Adventure have closed their Lake Forest Park storefront, and moved sales to the same location as their repair building at 6801 216th St SW, at the intersection of 216th St. SW and Interurban Trail. Their unlabelled "Bike store" icon moved to reflect the move.
 * New second bike store in Bothell: Bicycle Centres of Everett in Bothell, on Beardslee Blvd near Cascadia College/UW BOthell. An icon will be added.
 * Also on Beardslee, a section of eastbound bike lane got upgraded to a separated path, from NE 185th to a bit short of 110th Ave NE. Basically, it's the area in front of the new dorms. Markings will be changed to reflect that section.
+* TEMPORARY CLOSURE: Central Kirkland Connector is CLOSED AGAIN in the same place as last year, 52nd to 108th, through at least end of January 2027. This will probably force a December update. It's more sewer line replacement followup work.
 
 Previous releases:
 
