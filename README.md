@@ -20,10 +20,13 @@ You may submit new route data via issues here on Github, or [leave them in the "
 
 Coming in next release:
 
-* Amped Adventure have closed their Lake Forest Park storefront, and moved sales to the same location as their repair building at 6801 216th St SW, at the intersection of 216th St. SW and Interurban Trail. Their unlabelled "Bike store" icon moved to reflect the move.
-* New second bike store in Bothell: Bicycle Centres of Everett in Bothell, on Beardslee Blvd near Cascadia College/UW BOthell. An icon will be added.
-* Also on Beardslee, a section of eastbound bike lane got upgraded to a separated path, from NE 185th to a bit short of 110th Ave NE. Basically, it's the area in front of the new dorms. Markings will be changed to reflect that section.
-* TEMPORARY CLOSURE: Central Kirkland Connector is CLOSED AGAIN in the same place as last year, 52nd to 108th, through at least end of January 2027. This will probably force a December update. It's more sewer line replacement followup work.
+* ADDED: Bike lanes, occasionally buffered, on 16th Ave SW between SW 100th and SW 107th in White Center. (Thanks to BobCo for the update!) (MEGAMAP only)
+* ADDED: Final leg of Shores to Stores Neighbourhood-Greenway-ish route in Kirkland, connecting Slater to 124th via NE 112th Place. I can't tell what's different but I'll assume there's more sharrow paint or something. (Both maps)
+* ADDED: Scriber Creek Trail Phase 3, finally making that isolated bit of trail along the north side of 196th SW make a _little_ sense. The city website still has it as "under construction" but it is in fact actually open, meaning someone's website update didn't happen. Not the first time. (Both maps)
+* Amped Adventure have closed their Lake Forest Park storefront, and moved sales to the same location as their repair building at 6801 216th St SW, at the intersection of 216th St. SW and Interurban Trail. Their unlabelled "Bike store" icon moved to reflect the move. (Both maps)
+* New second bike store in Bothell: Bicycle Centres of Everett in Bothell, on Beardslee Blvd near Cascadia College/UW BOthell. An icon will be added. (Both maps)
+* Also on Beardslee, a section of eastbound bike lane got upgraded to a separated path, from NE 185th to a bit short of 110th Ave NE. Basically, it's the area in front of the new dorms. Markings will be changed to reflect that section. (Both maps)
+* TEMPORARY CLOSURE: Central Kirkland Connector is CLOSED AGAIN in the same place as last year, 52nd to 108th, through at least end of January 2027. This by itself would probably force a December update. It's more sewer line replacement followup work. (MEGAMAP only)
 
 Previous releases:
 
