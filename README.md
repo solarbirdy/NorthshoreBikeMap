@@ -11,25 +11,25 @@ Combining Greater Northshore, City of Seattle, 2 Line Eastside, and Newcastle to
 
 You may submit new route data via issues here on Github, or [leave them in the "contact me" post on my blog](https://solarbird.net/blog/2024/06/17/contact-bikemap/).
 
-**Latest Release 2.1.7 - November 27, 2026**
+**Latest Release 2.1.8 - December 15, 2026**
+
+* ADDED: Bike lanes, occasionally buffered, on 16th Ave SW between SW 100th and SW 107th in White Center. (Thanks to [BobCo](https://social.ridetrans.it/@bobco85) on Mastodon for the update!) (MEGAMAP only)
+* ADDED: Final leg of Shores to Stores Neighbourhood-Greenway-ish route in Kirkland, connecting Slater to 124th via NE 112th Place. I can't tell what's different but I'll assume there's more sharrow paint or something. (Both maps)
+* ADDED: Scriber Creek Trail Phase 3, finally making that isolated bit of trail along the north side of 196th SW make a _little_ sense. The city website still has it as "under construction" but it is in fact actually open, meaning someone's website update didn't happen. Not the first time. (Both maps)
+* ADDED: Shared bike/ped path on 100th Ave NE in Bellevue between NE 14th and NE 24th, along with the two blocks of sharrow (west side) and buffered bike lane (east side). This project is officially still under construction, but the bike infrastructure portion is complete and open. (NEGAMAP only)
+* ADDED: New second bike store in Bothell: Bicycle Centres of Everett in Bothell, on Beardslee Blvd near Cascadia College/UW Bothell. An icon will be added. (Both maps)
+* MOVED: Amped Adventure have closed their Lake Forest Park storefront, moving sales to the same location as their repair building at 6801 216th St SW, at the intersection of 216th St. SW and Interurban Trail. Their unlabelled "Bike store" icon has moved accordingly. (Both maps)
+* UPGRADED: On Beardslee in Bothell, a section of eastbound bike lane got upgraded to a separated path, from NE 185th to a bit short of 110th Ave NE. Basically, it's the area in front of the new dorms. Markings have been changed to reflect the upgrade. (Both maps)
+* TEMPORARY CLOSURE: Central Kirkland Connector is CLOSED AGAIN in the same place as last year, 52nd to 108th, through at least end of January 2027. This by itself would probably force a December update. It's more sewer line replacement followup work. (MEGAMAP only)
+
+Previous releases:
+
+Changes with 2.1.7 (November 27, 2026):
 
 * UPGRADED: Bike lanes between Seward Park and Chief Sealth Trail are now separated and protected by barriers; markings upgraded to reflect that (MEGAMAP only)
 * ADDED: As almost an accident of construction, the first micro-segment of Eastrail Trail in the downtown segment around Woodinville already exists, connecting 132nd and 133rd along Woodinville-Snohomish Road. It's fully signed and everything. There are other sections also completed, but still are fenced off, pending landscaping and connections to unbuilt infrastructure. (Both maps)
 * CLOSURE EXTENDED: 80th Ave NE in Kenmore north of SR-522 will remain closed to through traffic for construction into late spring 2027, due to the contractor's decision to work through the winter as weather permits. The plan had been to cease work for some months and complete in late spring and summer, so this should result in the project being completed sooner overall. (Both maps)
 * WORK TIME EXTENDED: The NE 125th/NE 130th rework is not complete and won't be for another few months depending upon weather, but the map still showed "through November 2026." I have updated the notice to read "into early 2027" as while work does continue there is not a firm end date. (Both maps)
-
-Coming in next release:
-
-* ADDED: Bike lanes, occasionally buffered, on 16th Ave SW between SW 100th and SW 107th in White Center. (Thanks to BobCo for the update!) (MEGAMAP only)
-* ADDED: Final leg of Shores to Stores Neighbourhood-Greenway-ish route in Kirkland, connecting Slater to 124th via NE 112th Place. I can't tell what's different but I'll assume there's more sharrow paint or something. (Both maps)
-* ADDED: Scriber Creek Trail Phase 3, finally making that isolated bit of trail along the north side of 196th SW make a _little_ sense. The city website still has it as "under construction" but it is in fact actually open, meaning someone's website update didn't happen. Not the first time. (Both maps)
-* ADDED: Shared bike/ped path on 100th Ave NE in Bellevue between NE 14th and NE 24th, along with the two blocks of sharrow (west side) and buffered bike lane (east side). (NEGAMAP only)
-* ADDED: New second bike store in Bothell: Bicycle Centres of Everett in Bothell, on Beardslee Blvd near Cascadia College/UW BOthell. An icon will be added. (Both maps)
-* MOVED: Amped Adventure have closed their Lake Forest Park storefront, and moved sales to the same location as their repair building at 6801 216th St SW, at the intersection of 216th St. SW and Interurban Trail. Their unlabelled "Bike store" icon has moved accordingly. (Both maps)
-* UPGRADED: On Beardslee in Bothell, a section of eastbound bike lane got upgraded to a separated path, from NE 185th to a bit short of 110th Ave NE. Basically, it's the area in front of the new dorms. Markings will be changed to reflect that section. (Both maps)
-* TEMPORARY CLOSURE: Central Kirkland Connector is CLOSED AGAIN in the same place as last year, 52nd to 108th, through at least end of January 2027. This by itself would probably force a December update. It's more sewer line replacement followup work. (MEGAMAP only)
-
-Previous releases:
 
 Changes with 2.1.6 (October 10, 2026):
 
